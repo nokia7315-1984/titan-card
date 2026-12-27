@@ -1,0 +1,275 @@
+{
+ "type": "flex",
+ "altText": "張銘峰 TITAN 的電子名片｜工業燃燒設備技術服務",
+ "contents": {
+  "type": "carousel",
+  "contents": [
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#0F3761",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/titan-card/v1-p1.jpg",
+       "size": "full",
+       "aspectRatio": "1040:1872",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "83.44%",
+       "width": "42.60%",
+       "height": "5.67%",
+       "action": {
+        "type": "uri",
+        "label": "撥打手機",
+        "uri": "tel:+886912280636"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "51.00%",
+       "offsetTop": "83.44%",
+       "width": "42.60%",
+       "height": "5.67%",
+       "action": {
+        "type": "uri",
+        "label": "公司地圖",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E7%91%9E%E5%85%89%E8%B7%AF76%E5%B7%B743%E8%99%9F3%E6%A8%93"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "90.22%",
+       "width": "87.20%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "分享名片",
+        "uri": "https://liff.line.me/LIFF_ID_HERE"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#0F3761",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/titan-card/v1-p2.jpg",
+       "size": "full",
+       "aspectRatio": "1040:1872",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "91.00%",
+       "width": "42.60%",
+       "height": "5.67%",
+       "action": {
+        "type": "uri",
+        "label": "汎太宇官網",
+        "uri": "https://www.eclipseburner.com.tw/"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "51.00%",
+       "offsetTop": "91.00%",
+       "width": "42.60%",
+       "height": "5.67%",
+       "action": {
+        "type": "uri",
+        "label": "台順全官網",
+        "uri": "https://www.bosco.com.tw/"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#0F3761",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/titan-card/v1-p3.jpg",
+       "size": "full",
+       "aspectRatio": "1040:1872",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "90.22%",
+       "width": "87.20%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "撥打手機",
+        "uri": "tel:+886912280636"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#0F3761",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/titan-card/v1-p4.jpg",
+       "size": "full",
+       "aspectRatio": "1040:1872",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "90.22%",
+       "width": "42.60%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "汎太宇產品",
+        "uri": "https://www.eclipseburner.com.tw/index.php/home/index/item.html?id=5"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "51.00%",
+       "offsetTop": "90.22%",
+       "width": "42.60%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "台順全產品",
+        "uri": "https://www.bosco.com.tw/product_list.html?id=56"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#0F3761",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/titan-card/v1-p5.jpg",
+       "size": "full",
+       "aspectRatio": "1040:1872",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "51.00%",
+       "offsetTop": "90.22%",
+       "width": "42.60%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "撥打手機",
+        "uri": "tel:+886912280636"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
