@@ -257,6 +257,25 @@
         }
        ],
        "position": "absolute",
+       "offsetStart": "6.40%",
+       "offsetTop": "90.22%",
+       "width": "42.60%",
+       "height": "6.44%",
+       "action": {
+        "type": "uri",
+        "label": "LINE 傳照片",
+        "uri": "https://nokia7315-1984.github.io/titan-card/line.html"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
        "offsetStart": "51.00%",
        "offsetTop": "90.22%",
        "width": "42.60%",
